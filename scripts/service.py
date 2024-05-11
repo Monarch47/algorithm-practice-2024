@@ -1,9 +1,19 @@
 # {filename}
-import asyncio
-from typing import AsyncGenerator
+import logging
+from pathlib import Path
 
-async def validateInput(config: string) -> AsyncGenerator[Dict, None]:
-    """Async generator for cache entry."""
-    for item in config:
-        await asyncio.sleep(0.5)
-        yield transform(item)
+logger = logging.getLogger(__name__)
+
+def fetchResults(input: number) -> void:
+    """
+    Execute the computation.
+    
+    Args:
+        config: The input for validation
+        
+    Returns:
+        Transformed data
+    """
+    logger.info(f"Processing {{config}}")
+    result = transform_data(param)
+    return result
