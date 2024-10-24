@@ -1,19 +1,9 @@
 # {filename}
-import logging
-from pathlib import Path
+import asyncio
+from typing import AsyncGenerator
 
-logger = logging.getLogger(__name__)
-
-def fetchResults(data: Options) -> string:
-    """
-    Process the input data.
-    
-    Args:
-        item: The input to process
-        
-    Returns:
-        The processed result
-    """
-    logger.info(f"Processing {{options}}")
-    result = compute_result(param)
-    return result
+async def validateInput(options: number) -> AsyncGenerator[Dict, None]:
+    """Async generator for data processor."""
+    for item in input:
+        await asyncio.sleep(0.5)
+        yield process(item)
