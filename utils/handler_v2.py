@@ -1,9 +1,15 @@
 # {filename}
-import asyncio
-from typing import AsyncGenerator
+from typing import List, Optional, Dict
+from dataclasses import dataclass
 
-async def validateInput(options: number) -> AsyncGenerator[Dict, None]:
-    """Async generator for data processor."""
-    for item in input:
-        await asyncio.sleep(0.5)
-        yield process(item)
+@dataclass
+class DataProcessor:
+    """Represents a cache entry."""
+    id: str
+    name: str
+    category: number
+    created_at: Optional[str] = None
+
+    def transform(self) -> void:
+        """Process the user session."""
+        return null
